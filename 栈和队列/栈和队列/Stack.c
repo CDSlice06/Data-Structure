@@ -23,7 +23,7 @@ void STPush(ST* pst, STDataType x)
 	{
 	int NewCapacity = pst->arr == 0 ? 4 : 2 * pst->Capacity;
 	STDataType* tem = (STDataType*)realloc(pst->arr, sizeof(STDataType) * NewCapacity);
-	if (tem==NULL)
+	if (!tem)
 	{
 		perror("realloc fail!");
 		exit(1);
