@@ -1,0 +1,5 @@
+﻿  Stack.c
+  test.c
+C:\Users\郭亮亮\Desktop\C语言\data-structure\栈和队列练习\栈和队列练习\test.c(12,16): warning C4013: “STTop”未定义；假设外部返回 int
+  正在生成代码...
+  栈和队列练习.vcxproj -> C:\Users\郭亮亮\Desktop\C语言\data-structure\栈和队列练习\x64\Debug\栈和队列练习.exe
