@@ -1,0 +1,3 @@
+﻿  Heap.c
+C:\Users\郭亮亮\Desktop\C语言\data-structure\二叉树-堆\二叉树-堆\Heap.c(74,10): warning C4133: “=”: 从“HP *”到“HPDataType *”的类型不兼容
+  二叉树-堆.vcxproj -> C:\Users\郭亮亮\Desktop\C语言\data-structure\二叉树-堆\x64\Debug\二叉树-堆.exe
