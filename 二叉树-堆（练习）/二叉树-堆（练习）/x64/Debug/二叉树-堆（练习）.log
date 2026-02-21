@@ -1,0 +1,11 @@
+﻿  Heap.c
+C:\Users\郭亮亮\Desktop\C语言\data-structure\二叉树-堆（练习）\二叉树-堆（练习）\Heap.c(74,10): warning C4133: “=”: 从“HP *”到“HPDataType *”的类型不兼容
+C:\Users\郭亮亮\Desktop\C语言\data-structure\二叉树-堆（练习）\二叉树-堆（练习）\Heap.c(92,2): warning C4047: “return”:“HPDataType *”与“HPDataType”的间接级别不同
+C:\Users\郭亮亮\Desktop\C语言\data-structure\二叉树-堆（练习）\二叉树-堆（练习）\Heap.c(7,1): warning C4716: “Swap”: 必须返回一个值
+C:\Users\郭亮亮\Desktop\C语言\data-structure\二叉树-堆（练习）\二叉树-堆（练习）\Heap.c(38,1): warning C4716: “HPAdjustUp”: 必须返回一个值
+C:\Users\郭亮亮\Desktop\C语言\data-structure\二叉树-堆（练习）\二叉树-堆（练习）\Heap.c(20,1): warning C4716: “HPDestroy”: 必须返回一个值
+C:\Users\郭亮亮\Desktop\C语言\data-structure\二叉树-堆（练习）\二叉树-堆（练习）\Heap.c(60,1): warning C4716: “HPAdjustDown”: 必须返回一个值
+C:\Users\郭亮亮\Desktop\C语言\data-structure\二叉树-堆（练习）\二叉树-堆（练习）\Heap.c(13,1): warning C4716: “HPInit”: 必须返回一个值
+C:\Users\郭亮亮\Desktop\C语言\data-structure\二叉树-堆（练习）\二叉树-堆（练习）\Heap.c(87,1): warning C4716: “HPPop”: 必须返回一个值
+C:\Users\郭亮亮\Desktop\C语言\data-structure\二叉树-堆（练习）\二叉树-堆（练习）\Heap.c(79,1): warning C4715: “HPPush”: 不是所有的控件路径都返回值
+  二叉树-堆（练习）.vcxproj -> C:\Users\郭亮亮\Desktop\C语言\data-structure\二叉树-堆（练习）\x64\Debug\二叉树-堆（练习）.exe
