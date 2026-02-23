@@ -1,6 +1,36 @@
 #include"Tree.h"
+
+// 通过前序遍历的数组"ABD##E#H##CF##G##"构建二叉树
+BTNode* BinaryTreeCreate(BTDataType* a, int n, int* pi)
+{
+	if (*pi>=n||a[*pi] == '#')
+	{ 
+		(*pi)++;
+		return NULL;
+	}
+	BTNode* root = (BTNode*)malloc(sizeof(BTNode));
+	if (!root)
+	{
+		perror("malloc fail!");
+		exit(1);
+	}
+	root->val = a[(*pi)++];
+	root->left = BinaryTreeCreate(a, n, pi);
+	root->right = BinaryTreeCreate(a, n, pi);
+	return root;
+}
 // 二叉树销毁
-void BinaryTreeDestory(BTNode** root);
+void BinaryTreeDestory(BTNode** root)
+{
+	if (root==NULL||*root==NULL)
+	{
+		return;
+	}
+	BinaryTreeDestory(&((*root)->left));
+	BinaryTreeDestory(&((*root)->right));
+	free(*root);
+	*root = NULL;
+}
 // 二叉树节点个数
 int BinaryTreeSize(BTNode* root)
 {
@@ -78,10 +108,25 @@ void BinaryTreePostOrder(BTNode* root)
 {
 	if (!root)
 	{
-		printf("N");
+		printf("N ");
 		return;
 	}
 	BinaryTreePostOrder(root->left);
 	BinaryTreePostOrder(root->right);
 	printf("%d", root->val);
 }
+#include"Queue.h"
+// 层序遍历
+void BinaryTreeLevelOrder(BTNode* root)
+{
+	Queue q;
+	QueueInit(&q);
+	if (root)
+	{
+		QueuePush(&q, root);
+		QueuePop(&q);
+	}
+
+}
+// 判断二叉树是否是完全二叉树
+int BinaryTreeComplete(BTNode* root);

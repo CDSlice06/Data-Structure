@@ -123,10 +123,12 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="..\..\栈和队列（队列）\栈和队列（队列）\Queue.c" />
     <ClCompile Include="test.c" />
     <ClCompile Include="Tree.c" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="..\..\栈和队列（队列）\栈和队列（队列）\Queue.h" />
     <ClInclude Include="Tree.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

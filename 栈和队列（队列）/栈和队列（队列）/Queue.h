@@ -3,7 +3,7 @@
 #include<assert.h>
 #include<stdbool.h>
 #include<stdlib.h>
-typedef int QEDataType;
+typedef struct BinaryTreeNode* QEDataType;
 typedef struct Queuenode//一个节点的属性
 {
 	struct Queuenode* next;
