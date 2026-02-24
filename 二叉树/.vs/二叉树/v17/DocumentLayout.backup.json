@@ -7,12 +7,18 @@
       "RelativeMoniker": "D:0:0:{33827BD4-4493-49C6-9F27-9138CE234B00}|\u4E8C\u53C9\u6811\\\u4E8C\u53C9\u6811.vcxproj|solutionrelative:\u4E8C\u53C9\u6811\\Tree.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{33827BD4-4493-49C6-9F27-9138CE234B00}|\u4E8C\u53C9\u6811\\\u4E8C\u53C9\u6811.vcxproj|C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u4E8C\u53C9\u6811\\\u4E8C\u53C9\u6811\\Tree.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{33827BD4-4493-49C6-9F27-9138CE234B00}|\u4E8C\u53C9\u6811\\\u4E8C\u53C9\u6811.vcxproj|solutionrelative:\u4E8C\u53C9\u6811\\Tree.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{33827BD4-4493-49C6-9F27-9138CE234B00}|\u4E8C\u53C9\u6811\\\u4E8C\u53C9\u6811.vcxproj|C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u4E8C\u53C9\u6811\\\u4E8C\u53C9\u6811\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{33827BD4-4493-49C6-9F27-9138CE234B00}|\u4E8C\u53C9\u6811\\\u4E8C\u53C9\u6811.vcxproj|solutionrelative:\u4E8C\u53C9\u6811\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{33827BD4-4493-49C6-9F27-9138CE234B00}|\u4E8C\u53C9\u6811\\\u4E8C\u53C9\u6811.vcxproj|C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u4E8C\u53C9\u6811\\\u4E8C\u53C9\u6811\\Tree.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{33827BD4-4493-49C6-9F27-9138CE234B00}|\u4E8C\u53C9\u6811\\\u4E8C\u53C9\u6811.vcxproj|solutionrelative:\u4E8C\u53C9\u6811\\Tree.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{33827BD4-4493-49C6-9F27-9138CE234B00}|\u4E8C\u53C9\u6811\\\u4E8C\u53C9\u6811.vcxproj|C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\Queue.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33827BD4-4493-49C6-9F27-9138CE234B00}|\u4E8C\u53C9\u6811\\\u4E8C\u53C9\u6811.vcxproj|C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\Queue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,33 +28,55 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
+              "Title": "Queue.c",
+              "DocumentMoniker": "C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\Queue.c",
+              "RelativeDocumentMoniker": "..\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\Queue.c",
+              "ToolTip": "C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\Queue.c",
+              "RelativeToolTip": "..\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\Queue.c",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-02-23T14:36:01.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Queue.h",
+              "DocumentMoniker": "C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\Queue.h",
+              "RelativeDocumentMoniker": "..\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\Queue.h",
+              "ToolTip": "C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\Queue.h",
+              "RelativeToolTip": "..\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\\u6808\u548C\u961F\u5217\uFF08\u961F\u5217\uFF09\\Queue.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-23T14:35:58.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Tree.h",
               "DocumentMoniker": "C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u4E8C\u53C9\u6811\\\u4E8C\u53C9\u6811\\Tree.h",
               "RelativeDocumentMoniker": "\u4E8C\u53C9\u6811\\Tree.h",
               "ToolTip": "C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u4E8C\u53C9\u6811\\\u4E8C\u53C9\u6811\\Tree.h",
               "RelativeToolTip": "\u4E8C\u53C9\u6811\\Tree.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-02-21T17:25:46.899Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-21T17:25:46.899Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "test.c",
               "DocumentMoniker": "C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u4E8C\u53C9\u6811\\\u4E8C\u53C9\u6811\\test.c",
               "RelativeDocumentMoniker": "\u4E8C\u53C9\u6811\\test.c",
               "ToolTip": "C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u4E8C\u53C9\u6811\\\u4E8C\u53C9\u6811\\test.c",
               "RelativeToolTip": "\u4E8C\u53C9\u6811\\test.c",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2026-02-21T17:25:37.572Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-21T17:25:37.572Z"
             },
             {
               "$type": "Document",
@@ -58,7 +86,7 @@
               "RelativeDocumentMoniker": "\u4E8C\u53C9\u6811\\Tree.c",
               "ToolTip": "C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u4E8C\u53C9\u6811\\\u4E8C\u53C9\u6811\\Tree.c",
               "RelativeToolTip": "\u4E8C\u53C9\u6811\\Tree.c",
-              "ViewState": "AgIAADYAAAAAAAAAAAAAADcAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
               "WhenOpened": "2026-02-21T17:24:48.17Z",
               "EditorCaption": ""

@@ -122,11 +122,47 @@ void BinaryTreeLevelOrder(BTNode* root)
 	Queue q;
 	QueueInit(&q);
 	if (root)
+	QueuePush(&q, root);
+	while (!QueueEmpty(&q))
 	{
-		QueuePush(&q, root);
+		BTNode* front = QueueFront(&q);
 		QueuePop(&q);
+		printf("%d", front->val);
+		if(front->left)
+		QueuePush(&q, front->left);
+		if(front->right)
+		QueuePush(&q, front->right);
 	}
 
 }
 // 判断二叉树是否是完全二叉树
-int BinaryTreeComplete(BTNode* root);
+bool BinaryTreeComplete(BTNode* root)
+{
+	Queue q;
+	QueueInit(&q);
+	if (root)
+		QueuePush(&q, root);
+	while (!QueueEmpty(&q))
+	{
+		BTNode* front = QueueFront(&q);
+		QueuePop(&q);
+		if (front == NULL)
+		{
+			break;
+		}
+		QueuePush(&q, front->left);
+		QueuePush(&q, front->right);
+	}
+	while (!QueueEmpty(&q))
+	{
+		BTNode* front = QueueFront(&q);
+		QueuePop(&q);
+		if (front)
+		{
+			QueueDestroy(&q);
+			return false;
+		}
+	}
+	QueueDestroy(&q);
+	return true;
+}

@@ -1,0 +1,9 @@
+﻿  test.c
+  Tree.c
+C:\Users\郭亮亮\Desktop\C语言\data-structure\二叉树（重温）\二叉树（重温）\Tree.c(14,27): warning C4047: “函数”:“BTNode **”与“BinaryTreeNode *”的间接级别不同
+C:\Users\郭亮亮\Desktop\C语言\data-structure\二叉树（重温）\二叉树（重温）\Tree.c(14,27): warning C4024: “BinaryTreeDestory”: 形参和实参 1 的类型不同
+C:\Users\郭亮亮\Desktop\C语言\data-structure\二叉树（重温）\二叉树（重温）\Tree.c(15,27): warning C4047: “函数”:“BTNode **”与“BinaryTreeNode *”的间接级别不同
+C:\Users\郭亮亮\Desktop\C语言\data-structure\二叉树（重温）\二叉树（重温）\Tree.c(15,27): warning C4024: “BinaryTreeDestory”: 形参和实参 1 的类型不同
+  正在生成代码...
+C:\Users\郭亮亮\Desktop\C语言\data-structure\二叉树（重温）\二叉树（重温）\Tree.c(6,1): warning C4716: “BinaryTreeCreate”: 必须返回一个值
+  二叉树（重温）.vcxproj -> C:\Users\郭亮亮\Desktop\C语言\data-structure\二叉树（重温）\x64\Debug\二叉树（重温）.exe
