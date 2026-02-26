@@ -1,5 +1,2 @@
 ﻿  sort.c
-C:\Users\郭亮亮\Desktop\C语言\data-structure\排序\排序\sort.c(7,1): warning C4716: “swap”: 必须返回一个值
-C:\Users\郭亮亮\Desktop\C语言\data-structure\排序\排序\sort.c(37,1): warning C4717: “Quicksort”: 如递归所有控件路径，函数将导致运行时堆栈溢出
-C:\Users\郭亮亮\Desktop\C语言\data-structure\排序\排序\sort.c(37,1): warning C4716: “Quicksort”: 必须返回一个值
   排序.vcxproj -> C:\Users\郭亮亮\Desktop\C语言\data-structure\排序\x64\Debug\排序.exe
