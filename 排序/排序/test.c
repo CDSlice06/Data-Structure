@@ -1,4 +1,7 @@
 #include"sort.h"
+
+
+
 int main()
 {
 	int a[10] = { 6,3,7,8,1,9,0,5,4,2 };
@@ -10,6 +13,9 @@ int main()
 	SelectSort(a, 10);
 	ArrPrint(a, 10);
 	InsertSort(a, 10);
+	ArrPrint(a, 10);
+	ShellSort(a, 10);
+	ArrPrint(a, 10);
 	return 0;
 
 }
