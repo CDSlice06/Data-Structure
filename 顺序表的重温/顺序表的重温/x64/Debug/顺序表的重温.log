@@ -1,0 +1,5 @@
+﻿  SList.c
+C:\Users\郭亮亮\Desktop\C语言\data-structure\顺序表的重温\顺序表的重温\SList.c(45,4): error C2064: 项不会计算为接受 0 个参数的函数
+C:\Users\郭亮亮\Desktop\C语言\data-structure\顺序表的重温\顺序表的重温\SList.c(46,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  test.c
+  正在生成代码...

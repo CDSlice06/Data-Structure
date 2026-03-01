@@ -1,6 +1,7 @@
 #pragma once
 #include<stdio.h>
 #include<assert.h>
+#include<string.h>
 void swap(int* p1, int* p2);
 void ArrPrint(int* a, int n);
 //优化快排
@@ -23,6 +24,8 @@ int PartSort1(int* a, int left, int right);
 int PartSort2(int* a, int left, int right);
 //归并排序（递归）
 void MergeSort(int* a, int n);
+//实现归并排序的主体函数
+void _MergeSort(int* a, int* tmp, int begin, int end);
 //规划排序（非递归）
 void MergeSortNonR(int* a, int n);
 //计数排序

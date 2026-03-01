@@ -16,6 +16,11 @@ int main()
 	ArrPrint(a, 10);
 	ShellSort(a, 10);
 	ArrPrint(a, 10);
+	CountSort(a, 10);
+	ArrPrint(a, 10);
+	MergeSort(a, 10);
+	ArrPrint(a, 10);
+
 	return 0;
 
 }
