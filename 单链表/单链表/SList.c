@@ -137,7 +137,7 @@ void SLTErase(SLTNode** pphead, SLTNode* pos)//对链表pos位置删除的实现
 {
 	assert(pos);
 	assert(pphead && *pphead);
-	if (pos=*pphead)
+	if (pos==*pphead)
 	{
 		SListPopFront(pphead);//pos是头结点
 	}

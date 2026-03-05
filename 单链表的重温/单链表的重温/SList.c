@@ -104,19 +104,60 @@ SLTNode* SLTFind(SLTNode* phead, SLTDataType x)
 //在指定位置之前插入数据
 void SLTInsert(SLTNode** pphead, SLTNode* pos, SLTDataType x)
 {
-	assert(pphead);
+	assert(pos);
+	assert(pphead && *pphead);
 	SLTNode* newnode = CreateNode(x);
-	SLTNode* cur = *pphead;
-	while (cur ->next!= pos)
+	SLTNode* prev = *pphead;
+	if (*pphead == pos)
 	{
-		cur = cur->next;
+		SLTPushFront(pphead, x);
 	}
-	cur->next = newnode;
+	else
+	{
+	while (prev ->next!= pos)
+	{
+		prev = prev->next;
+	}
+	prev->next = newnode;
 	newnode->next = pos;
+	}
 }
 //删除pos节点
-void SLTErase(SLTNode** pphead, SLTNode* pos);
+void SLTErase(SLTNode** pphead, SLTNode* pos)
+{
+	assert(pos);
+	assert(pphead&&*pphead);
+	if (pos == *pphead)
+	{
+		SLTPopFront(pphead);
+	}
+	//pos-1 pos pos+1
+	else
+	{
+	SLTNode* prev = *pphead;
+	while (prev!=NULL&&prev->next != pos)
+	{
+		prev = prev->next;
+	}
+	prev->next= pos->next;
+	free(pos);
+	}
+}
 //在指定位置之后插入数据
-void SLTInsertAfter(SLTNode* pos, SLTDataType x);
+void SLTInsertAfter(SLTNode* pos, SLTDataType x)
+{
+	assert(pos);
+	SLTNode* newnode = CreateNode(x);
+	newnode->next = pos->next;
+	pos->next = newnode;
+	
+}
 //删除pos之后的节点
-void SLTEraseAfter(SLTNode* pos);
+void SLTEraseAfter(SLTNode* pos)
+{
+	assert(pos);
+	
+	SLTNode* del = pos->next;
+	pos->next = del->next;
+	free(del);
+}
