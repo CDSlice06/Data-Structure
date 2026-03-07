@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u5355\u94FE\u8868\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{99273915-8E86-430B-84CD-9D05B673F6FC}|\u5355\u94FE\u8868\\\u5355\u94FE\u8868.vcxproj|C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u5355\u94FE\u8868\\\u5355\u94FE\u8868\\SList.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{99273915-8E86-430B-84CD-9D05B673F6FC}|\u5355\u94FE\u8868\\\u5355\u94FE\u8868.vcxproj|solutionrelative:\u5355\u94FE\u8868\\SList.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{99273915-8E86-430B-84CD-9D05B673F6FC}|\u5355\u94FE\u8868\\\u5355\u94FE\u8868.vcxproj|C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u5355\u94FE\u8868\\\u5355\u94FE\u8868\\SList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{99273915-8E86-430B-84CD-9D05B673F6FC}|\u5355\u94FE\u8868\\\u5355\u94FE\u8868.vcxproj|solutionrelative:\u5355\u94FE\u8868\\SList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99273915-8E86-430B-84CD-9D05B673F6FC}|\u5355\u94FE\u8868\\\u5355\u94FE\u8868.vcxproj|C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u5355\u94FE\u8868\\\u5355\u94FE\u8868\\SList.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{99273915-8E86-430B-84CD-9D05B673F6FC}|\u5355\u94FE\u8868\\\u5355\u94FE\u8868.vcxproj|solutionrelative:\u5355\u94FE\u8868\\SList.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{99273915-8E86-430B-84CD-9D05B673F6FC}|\u5355\u94FE\u8868\\\u5355\u94FE\u8868.vcxproj|C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u5355\u94FE\u8868\\\u5355\u94FE\u8868\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -22,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
@@ -39,7 +39,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "SList.h",
               "DocumentMoniker": "C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u5355\u94FE\u8868\\\u5355\u94FE\u8868\\SList.h",
               "RelativeDocumentMoniker": "\u5355\u94FE\u8868\\SList.h",
@@ -48,17 +48,18 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-02-06T03:52:26.099Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "SList.c",
               "DocumentMoniker": "C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u5355\u94FE\u8868\\\u5355\u94FE\u8868\\SList.c",
               "RelativeDocumentMoniker": "\u5355\u94FE\u8868\\SList.c",
               "ToolTip": "C:\\Users\\\u90ED\u4EAE\u4EAE\\Desktop\\C\u8BED\u8A00\\data-structure\\\u5355\u94FE\u8868\\\u5355\u94FE\u8868\\SList.c",
               "RelativeToolTip": "\u5355\u94FE\u8868\\SList.c",
-              "ViewState": "AgIAAIoAAAAAAAAAAAAAAHIAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAHIAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
               "WhenOpened": "2026-02-06T03:52:00.015Z",
               "EditorCaption": ""

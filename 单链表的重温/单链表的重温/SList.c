@@ -107,13 +107,13 @@ void SLTInsert(SLTNode** pphead, SLTNode* pos, SLTDataType x)
 	assert(pos);
 	assert(pphead && *pphead);
 	SLTNode* newnode = CreateNode(x);
-	SLTNode* prev = *pphead;
 	if (*pphead == pos)
 	{
 		SLTPushFront(pphead, x);
 	}
 	else
 	{
+		SLTNode* prev = *pphead;
 	while (prev ->next!= pos)
 	{
 		prev = prev->next;
@@ -155,7 +155,7 @@ void SLTInsertAfter(SLTNode* pos, SLTDataType x)
 //删除pos之后的节点
 void SLTEraseAfter(SLTNode* pos)
 {
-	assert(pos);
+	assert(pos&&pos->next);
 	
 	SLTNode* del = pos->next;
 	pos->next = del->next;
