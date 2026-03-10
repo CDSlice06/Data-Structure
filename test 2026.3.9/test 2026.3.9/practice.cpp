@@ -1,26 +1,42 @@
-class Date
-
+#include"practice.h"
+bool Date::CheckDate()const
 {
-
-public:
-
-	// 获取某年某月的天数
-
-	int GetMonthDay(int year, int month);
-
-
+	if (_month < 1 || _month>12 || _day<1 || _day > GetMonthDay(_year, _month))
+	{
+		return false;
+	}
+	else
+	{
+		return true;
+	}
+}
 
 	// 全缺省的构造函数
 
-	Date(int year = 1900, int month = 1, int day = 1);
+	//只能在声明处给缺省值,也就是.h文件里,这里不能给缺省值了
+	Date::Date(int year, int month, int day)
+	{
+		_year = year;
+		_month = month;
+		_day = day;
+	}
 
-
+	//打印年月日
+	void Date::Print() const
+	{
+		cout << _year << "/" << _month << "/" << _day << endl;
+	}
 
 	// 拷贝构造函数
 
   // d2(d1)
 
-	Date(const Date& d);
+	Date::Date(const Date& d)
+	{
+		this->_year = d._year;
+		_month = d._month;
+		_day = d._day;
+	}
 
 
 
@@ -28,49 +44,105 @@ public:
 
   // d2 = d3 -> d2.operator=(&d2, d3)
 
-	Date& operator=(const Date& d);
-
-
+	Date& Date::operator=(const Date& d)
+	{
+		_year = d._year;
+		_month = d._month;
+		_day = d._day;
+		return *this;
+	}
+	
 
 	// 析构函数
 
-	~Date();
+	Date::~Date()
+	{
+	}
 
 
 
 	// 日期+=天数
 
-	Date& operator+=(int day);
+	Date& Date::operator+=(int day)
+	{
+		if (day < 0)
+		{
+			return *this -= (-day);
+		}
+		_day += day;
+		while (_day > GetMonthDay(_year, _month))
+		{
+			++_month;
+			if (_month == 13)
+			{
+				_year++;
+				_month = 1;
+			}
+		}
+		return *this;
+	}
 
 
 
 	// 日期+天数
 
-	Date operator+(int day);
+	Date Date:: operator+(int day)const
+	{
+		Date tmp = *this;
+		tmp += day;
+		return tmp;
+	}
 
 
 
 	// 日期-天数
-
-	Date operator-(int day);
+	//用-=实现-可以少两次拷贝
+	Date Date::operator-(int day)const
+	{
+		Date tmp = *this;
+		tmp -= day;
+		return *this;
+	}
 
 
 
 	// 日期-=天数
 
-	Date& operator-=(int day);
+	Date& Date::operator-=(int day)
+	{
+		if (day < 0)
+		{
+			return *this += (-day);
+		}
+		_day -= day;
+		while (_day < 0)
+		{
+			--_month=12;
+			--_year;
+		}
+		_day += GetMonthDay(_year, _month);
+	}
 
 
 
 	// 前置++
 
-	Date& operator++();
+	Date& Date::operator++()
+	{
+		*this += 1;
+		return *this;
+	}
 
 
 
 	// 后置++
 
-	Date operator++(int);
+	Date Date::operator++(int)
+	{
+		Date tmp = *this;
+		*this += 1;
+		return tmp;
+	}
 
 
 
@@ -126,12 +198,8 @@ public:
 
 	int operator-(const Date& d);
 
-private:
 
-	int _year;
 
-	int _month;
 
-	int _day;
-
-};
+ostream& operator<<(ostream& out, const Date& d);
+istream& operator>>(istream& in, Date& d);
