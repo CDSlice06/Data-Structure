@@ -8,6 +8,8 @@ class Date
 
 public:
 
+	friend ostream& operator<<(ostream& out, const Date& d);
+	friend istream& operator>>(istream& in, Date& d);
 	//日期检查
 	//声明一个不会修改对象任何成员变量的成员函数，既保护了对象，又能被 const 对象调用
 	//在函数后面加const,承诺不修改当前对象
@@ -105,43 +107,43 @@ public:
 
 	// >运算符重载
 
-	bool operator>(const Date& d);
+	bool operator>(const Date& d)const;
 
 
 
 	// ==运算符重载
 
-	bool operator==(const Date& d);
+	bool operator==(const Date& d)const;
 
 
 
 	// >=运算符重载
 
-	bool operator >= (const Date& d);
+	bool operator >= (const Date& d)const;
 
 
 
 	// <运算符重载
 
-	bool operator < (const Date& d);
+	bool operator < (const Date& d)const;
 
 
 
 	// <=运算符重载
 
-	bool operator <= (const Date& d);
+	bool operator <= (const Date& d)const;
 
 
 
 	// !=运算符重载
 
-	bool operator != (const Date& d);
+	bool operator != (const Date& d)const;
 
 
 
 	// 日期-日期 返回天数
 
-	int operator-(const Date& d);
+	int operator-(const Date& d)const;
 
 private:
 
@@ -153,4 +155,4 @@ private:
 
 };
 ostream& operator<<(ostream& out, const Date& d);
-istream& operator>>(istream& in, Date& d);
+istream& operator>>(istream& in, Date& d); 

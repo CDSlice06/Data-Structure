@@ -148,58 +148,147 @@ bool Date::CheckDate()const
 
 	// 后置--
 
-	Date operator--(int);
+	Date Date::operator--(int)
+	{
+		Date tmp = *this;
+		*this -= 1;
+		return tmp;
+	}
+
 
 
 
 	// 前置--
 
-	Date& operator--();
+	Date& Date::operator--()
+	{
+		*this -= 1;
+		return *this;
+	}
 
 
 
 	// >运算符重载
 
-	bool operator>(const Date& d);
+	bool Date::operator>(const Date& d) const
+	{
+		if (_year > d._year)
+		{
+			return true;
+		}
+		else if(_year==d._year)
+		{
+			if (_month > d._month)
+			{
+				return true;
+			}
+			else if (_month == d._month)
+			{
+				return _day < d._day;
+			}
+		}
+		return false;
+	}
 
 
 
 	// ==运算符重载
 
-	bool operator==(const Date& d);
+	bool Date::operator==(const Date& d)const
+	{
+		return _year == d._year && _month == d._month && _day == d._day;
+	}
 
 
 
 	// >=运算符重载
 
-	bool operator >= (const Date& d);
+	bool Date::operator >= (const Date& d)const
+	{
+		return *this > d || *this == d;
+	}
+
 
 
 
 	// <运算符重载
 
-	bool operator < (const Date& d);
+	bool Date::operator < (const Date& d)const
+	{
+		return !(*this >= d);
+	}
 
 
 
 	// <=运算符重载
 
-	bool operator <= (const Date& d);
-
+	bool Date::operator <= (const Date& d)const
+	
+	{
+		return !(*this > d);
+	}
 
 
 	// !=运算符重载
 
-	bool operator != (const Date& d);
+	bool Date::operator != (const Date& d)const
+	{
+		return !(*this == d);
+	}
 
 
 
 	// 日期-日期 返回天数
 
-	int operator-(const Date& d);
+	int Date::operator-(const Date & d)const
+	{
+		//如果前者大,那么减出来的天数为正,而两个日期的差值必须为正
+		//这里用flag来使减出来为负值的天数为正
+		int flag = 1;
+		Date max = *this;
+		Date min = d;
+		if (*this < d)
+		{
+			max = d;
+			min = *this;
+			flag = -1;
+		}
+		int n = 0;
+		while (min != max)
+		{
+			//一直加1天,直到最小值等于最大值时,即为两天相差的天数
+			++min;
+			++n;
+		}
+		return n * flag;
+	}
 
 
 
 
-ostream& operator<<(ostream& out, const Date& d);
-istream& operator>>(istream& in, Date& d);
+	ostream& operator<<(ostream& out, const Date& d)
+	{
+		out << d._year << "年" << d._month << "月" << d._day << "日" << endl;
+
+		return out;
+	}
+
+	istream& operator>>(istream& in, Date& d)
+	{
+		while (1)
+		{
+			cout << "请依次输入年月日:>";
+			in >> d._year >> d._day >> d._day;
+			if (!d.CheckDate())
+			{
+				cout << "输入日期非法:";
+				d.Print();
+				cout << "请重新输入!!!" << endl;
+			}
+			else
+			{
+				break;
+			}
+		}
+		return in;
+	}
